@@ -4,10 +4,10 @@ A hub-and-spoke Certificate Lifecycle Management (CLM) desktop console and orche
 
 ## Documentation & Live Links
 
-- **Architecture & Deployment Runbook (v3):** [Certificate_Lifecycle_Automation_Runbook-v3-Complete.pdf (Google Drive)](https://drive.google.com/file/d/1dth30j4KpQaFPReXfRj_meAf5BQmjpok/view?usp=drivesdk)
-  > *Tip:* You can also commit a copy of the PDF into a `docs/` folder in this repository so visitors can view it directly on GitHub.
+- **Architecture & Deployment Runbook (v3):** [View PDF in repo (`docs/`)](docs/Certificate_Lifecycle_Automation_Runbook-v3-Complete.pdf) · [Google Drive Backup](https://drive.google.com/file/d/1dth30j4KpQaFPReXfRj_meAf5BQmjpok/view?usp=drivesdk)
+- **PKI & Certificate Lifecycle Management (Confluence):** [PKI & Certificate Lifecycle Management — al-techblog.atlassian.net](https://al-techblog.atlassian.net/wiki/spaces/FH/pages/11829250/PKI+Certificate+Lifecycle+Management)
 - **Live Certificate Inventory (Confluence):** [Live Certificate Inventory — al-techblog.atlassian.net](https://al-techblog.atlassian.net/wiki/spaces/FH/pages/12156929)
-- **WPF Management Console Script Backup:** [Start-CertDashboardGUI.ps1 (Google Drive)](https://drive.google.com/file/d/1ZKhKPL09LaNsobT-6hRp6w5vo0wMddnD/view?usp=drivesdk)
+- **WPF Management Console Script:** [`src/Start-CertDashboardGUI.ps1`](src/Start-CertDashboardGUI.ps1) · [Google Drive Backup](https://drive.google.com/file/d/1ZKhKPL09LaNsobT-6hRp6w5vo0wMddnD/view?usp=drivesdk)
 
 ## Architecture Overview
 
@@ -24,22 +24,19 @@ Rather than running Certbot on Linux hosts or installing ACME agents on individu
 
 ## Key Features
 
-- **Native WPF Management Console (`Start-CertDashboardGUI.ps1`):** Onboard managed certificate targets, inspect serial numbers and expiration status via centralized CSV/JSON inventory tracking, and trigger on-demand renewals.
-- **Automated ACMEv2 & AD CS Orchestration (`Invoke-CertLifecycle.ps1`):** Integrates internal AD CS database queries (`certutil`) and external Let's Encrypt renewals (`Posh-ACME` with Cloudflare DNS-01 API challenges).
+- **Native WPF Management Console (`src/Start-CertDashboardGUI.ps1`):** Onboard managed certificate targets, inspect serial numbers and expiration status via centralized CSV/JSON inventory tracking, and trigger on-demand renewals.
+- **Automated ACMEv2 & AD CS Orchestration (`Invoke-CertLifecycle.ps1` — coming soon):** Integrates internal AD CS database queries (`certutil`) and external Let's Encrypt renewals (`Posh-ACME` with Cloudflare DNS-01 API challenges).
 - **Cross-Platform Format Conversion & Push Deployment:** Automates OpenSSL and Java Keytool conversions across `PEM`, `PFX`/`P12`, and `JKS` formats, pushing renewed certificates directly to Windows IIS (WinRM) and Linux Apache (SSH/SCP).
 - **Governance Reporting & Alerting:** Generates HTML compliance dashboards, proactive expiration alerts, and automated Confluence REST API publishing for audit-ready PKI documentation.
 
-## Repository Structure (Suggested)
+## Repository Structure
 
 ```text
 cert-lifecycle-management/
 ├── docs/
 │   └── Certificate_Lifecycle_Automation_Runbook-v3-Complete.pdf
 ├── src/
-│   ├── Start-CertDashboardGUI.ps1
-│   └── Invoke-CertLifecycle.ps1
-├── config/
-│   └── targets.example.json
+│   └── Start-CertDashboardGUI.ps1
 ├── .gitignore
 └── README.md
 ```
