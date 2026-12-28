@@ -1,0 +1,26 @@
+# Certificates & Private Keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.csr
+*.jks
+*.keystore
+
+# Local Inventory, State & Logs
+targets.json
+cert_inventory.csv
+*.csv
+*.log
+*.html
+!README.md
+
+# Secrets & Credentials
+*token*
+*secret*
+*credential*
+*.xml
+.env
+*.ps1.bak
