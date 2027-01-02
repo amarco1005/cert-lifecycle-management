@@ -2,6 +2,9 @@
 
 A hub-and-spoke Certificate Lifecycle Management (CLM) desktop console and orchestration engine built with **PowerShell**, **Posh-ACME**, and **Windows Presentation Foundation (WPF)** to automate X.509 SSL/TLS certificate discovery, issuance, renewal, format conversion, and push deployment across hybrid Windows and Linux infrastructure.
 
+<img width="1920" height="1032" alt="POSHScreenShot" src="https://github.com/user-attachments/assets/7ac1a66f-52a2-463f-9762-59521919e4d7" />
+
+
 ## Documentation & Live Links
 
 - **Architecture & Deployment Runbook (v3):** [View PDF in repo (`docs/`)](docs/Certificate_Lifecycle_Automation_Runbook-v3-Complete.pdf) · [Google Drive Backup](https://drive.google.com/file/d/1dth30j4KpQaFPReXfRj_meAf5BQmjpok/view?usp=drivesdk)
