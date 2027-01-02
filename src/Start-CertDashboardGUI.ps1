@@ -16,9 +16,9 @@ foreach ($Dir in @($BaseDir, $RequestDir, $ExportDir)) {
 }
 
 $DefaultSettings = [PSCustomObject]@{
-    Emails        = @("albertm@al-techblog.com", "amarco114@gmail.com")
-    SelectedEmail = "albertm@al-techblog.com"
-    PrimaryDomain = "al-techblog.com"
+    Emails        = @("First Email", "Second Email")
+    SelectedEmail = "Email"
+    PrimaryDomain = "Domain Name"
     TargetHost    = ""
     TemplateName  = "WebServer"
 }
